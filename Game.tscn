@@ -1,0 +1,177 @@
+[gd_scene load_steps=21 format=3 uid="uid://basxjmjy412l1"]
+
+[ext_resource type="Texture2D" uid="uid://c2t7fcqsvq30s" path="res://AWESOMESAUCE.jpg" id="1_r0x5m"]
+[ext_resource type="Script" uid="uid://dj7pdrs556oei" path="res://player.gd" id="1_xkndl"]
+[ext_resource type="Texture2D" uid="uid://bo50wfwfkc426" path="res://BACKGORUND 2.png" id="2_joorw"]
+[ext_resource type="Texture2D" uid="uid://dtfml2qu341kv" path="res://TABLE.png" id="2_r0x5m"]
+[ext_resource type="Texture2D" uid="uid://ducklobrn44o7" path="res://Frame1.png" id="2_t88pq"]
+[ext_resource type="Texture2D" uid="uid://bd2ee583klyos" path="res://GOODCHAIR.png" id="3_2vekm"]
+[ext_resource type="Texture2D" uid="uid://3tsvyod6u7g5" path="res://Frame2.png" id="3_r0x5m"]
+[ext_resource type="Texture2D" uid="uid://dqcpy68nvvinj" path="res://Frame3.png" id="4_3mrqo"]
+[ext_resource type="Texture2D" uid="uid://d0aw8io6fd6km" path="res://PLATEEE.png" id="5_2vekm"]
+[ext_resource type="Texture2D" uid="uid://dhj5f8pbqjclh" path="res://eatchair.png" id="5_yx171"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_joorw"]
+size = Vector2(20.78945, 15.714712)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r0x5m"]
+size = Vector2(48.55226, 29.996414)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yx171"]
+size = Vector2(148, 143)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yhmtn"]
+size = Vector2(48, 123.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3mrqo"]
+size = Vector2(13.596598, 29.139841)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvtmh"]
+size = Vector2(141.5, 295)
+
+[sub_resource type="LabelSettings" id="LabelSettings_yx171"]
+font_size = 40
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gwjdr"]
+size = Vector2(96, 39.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sb48q"]
+size = Vector2(61, 62)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_joorw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_t88pq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_r0x5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3mrqo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_r0x5m")
+}],
+"loop": true,
+"name": &"Fly",
+"speed": 5.0
+}]
+
+[node name="Node" type="Node"]
+
+[node name="Background n stuff" type="RigidBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Background n stuff"]
+position = Vector2(501, 297)
+scale = Vector2(1.3541507, 1.2044647)
+texture = ExtResource("1_r0x5m")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Background n stuff"]
+position = Vector2(596.0728, 389)
+scale = Vector2(30.585436, 11.224666)
+shape = SubResource("RectangleShape2D_joorw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Background n stuff"]
+position = Vector2(187.91618, 311.40817)
+scale = Vector2(3.9167604, 11.37415)
+shape = SubResource("RectangleShape2D_r0x5m")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background n stuff"]
+position = Vector2(1497, 292.00003)
+scale = Vector2(1.4661498, 1.1976069)
+texture = ExtResource("2_joorw")
+
+[node name="chair" type="RigidBody2D" parent="."]
+position = Vector2(-7.6293945e-06, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="chair"]
+position = Vector2(1038.9999, 381)
+rotation = 3.1415925
+scale = Vector2(4.273249, -5.0072813)
+texture = ExtResource("3_2vekm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="chair"]
+position = Vector2(1135, 454)
+shape = SubResource("RectangleShape2D_yx171")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="chair"]
+position = Vector2(1185, 323)
+shape = SubResource("RectangleShape2D_yhmtn")
+
+[node name="Table (rigid) 2D" type="RigidBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Table (rigid) 2D"]
+position = Vector2(1683, 404.00003)
+scale = Vector2(12.852882, 11.314838)
+texture = ExtResource("2_r0x5m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table (rigid) 2D"]
+position = Vector2(1675, 480)
+scale = Vector2(27.790937, -5.1617465)
+shape = SubResource("RectangleShape2D_3mrqo")
+
+[node name="Person" type="RigidBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Person"]
+position = Vector2(1897, 396.00003)
+scale = Vector2(0.6638889, 0.67777777)
+texture = ExtResource("5_yx171")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Person"]
+position = Vector2(1901.75, 411)
+shape = SubResource("RectangleShape2D_lvtmh")
+
+[node name="plate" type="RigidBody2D" parent="."]
+
+[node name="Label" type="Label" parent="plate"]
+anchors_preset = -1
+anchor_left = -0.049000002
+anchor_top = -0.60700005
+anchor_right = 0.5
+anchor_bottom = -0.238
+offset_left = 1404.0
+offset_top = 209.0
+offset_right = 1930.0
+offset_bottom = 264.0
+text = "YOU WON EASY SANDWICH"
+label_settings = SubResource("LabelSettings_yx171")
+
+[node name="Sprite2D" type="Sprite2D" parent="plate"]
+position = Vector2(1782, 393)
+scale = Vector2(3.3563218, 3.2968745)
+texture = ExtResource("5_2vekm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="plate"]
+position = Vector2(1778, 399.75)
+shape = SubResource("RectangleShape2D_gwjdr")
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(100, 65)
+scale = Vector2(1.0010855, 1)
+script = ExtResource("1_xkndl")
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+position = Vector2(65.92843, 47)
+scale = Vector2(16.054813, -1.2882775)
+zoom = Vector2(2, 4)
+limit_enabled = false
+limit_left = 20
+limit_top = 10
+limit_right = 2030
+limit_bottom = 572
+limit_smoothed = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(65.92844, 48)
+shape = SubResource("RectangleShape2D_sb48q")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player"]
+position = Vector2(65.92844, 47)
+scale = Vector2(1.8945309, 1.9453124)
+sprite_frames = SubResource("SpriteFrames_joorw")
+animation = &"Fly"
+
+[connection signal="body_entered" from="plate" to="plate" method="_on_body_entered"]
